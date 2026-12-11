@@ -1,2 +1,2 @@
-# ML-Student-Performance-Analysis
-Student Performance Data Analysis using Python
+# Linear-Regression-1
+plotting the graphs for linear regression and analysis
